@@ -1,0 +1,7 @@
+# Cloudflare Pages redirects. Old download URLs that people saved, shared or
+# that crawlers still remember: send them to the current files instead of a 404.
+# When the brochure or film gets a new dated filename, add the old name here.
+/assets/nomad-twin-towers-brochure.jpg          /assets/nomad-twin-towers-brochure-2026-08-24.pdf  301
+/assets/nomad-twin-towers-brochure.pdf          /assets/nomad-twin-towers-brochure-2026-08-24.pdf  301
+/assets/nomad-twin-towers-brochure-2026-08.pdf  /assets/nomad-twin-towers-brochure-2026-08-24.pdf  301
+/assets/nomad-twin-towers-film.mp4              /assets/nomad-twin-towers-film-2026-08.mp4         301

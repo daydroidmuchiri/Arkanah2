@@ -108,32 +108,20 @@
         ],
         "containsPlace": [
           {
+            "@id": "https://nomadtwintowers.com/#apartment-1br",
             "@type": "Apartment",
             "name": "One Bedroom Apartment",
             "numberOfRooms": 1,
             "numberOfBedrooms": 1,
-            "floorSize": { "@type": "QuantitativeValue", "value": 60, "unitCode": "MTK" },
-            "offers": {
-              "@type": "Offer",
-              "price": 48000,
-              "priceCurrency": "USD",
-              "availability": "https://schema.org/PreOrder",
-              "url": "https://nomadtwintowers.com/#residences"
-            }
+            "floorSize": { "@type": "QuantitativeValue", "value": 60, "unitCode": "MTK" }
           },
           {
+            "@id": "https://nomadtwintowers.com/#apartment-2br",
             "@type": "Apartment",
             "name": "Two Bedroom Apartment",
             "numberOfRooms": 2,
             "numberOfBedrooms": 2,
-            "floorSize": { "@type": "QuantitativeValue", "value": 100, "unitCode": "MTK" },
-            "offers": {
-              "@type": "Offer",
-              "price": 70000,
-              "priceCurrency": "USD",
-              "availability": "https://schema.org/PreOrder",
-              "url": "https://nomadtwintowers.com/#residences"
-            }
+            "floorSize": { "@type": "QuantitativeValue", "value": 100, "unitCode": "MTK" }
           },
           { "@id": "https://nomadtwintowers.com/#retail" }
         ]
@@ -175,6 +163,24 @@
         "@id": "https://nomadtwintowers.com/#developer",
         "name": "Obsha Properties",
         "slogan": "Building Value. Creating Futures.",
+        "makesOffer": [
+          {
+            "@type": "Offer",
+            "itemOffered": { "@id": "https://nomadtwintowers.com/#apartment-1br" },
+            "price": 48000,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/PreOrder",
+            "url": "https://nomadtwintowers.com/#residences"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": { "@id": "https://nomadtwintowers.com/#apartment-2br" },
+            "price": 70000,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/PreOrder",
+            "url": "https://nomadtwintowers.com/#residences"
+          }
+        ],
         "telephone": "+254141700000",
         "email": "sales@nomadtwintowers.com",
         "address": {
@@ -806,7 +812,10 @@
           <p class="reveal" data-delay="2" style="margin-top:1rem">Visit the show apartment and sales gallery, or speak with our team about availability, floor plans and payment terms.</p>
           <div class="contact-rows reveal" data-delay="2">
             <a href="tel:+254141700000"><span class="lbl">Call / WhatsApp</span><span class="val">+254 141 700 000</span></a>
-            <a href="mailto:sales@nomadtwintowers.com"><span class="lbl">Email</span><span class="val">sales@nomadtwintowers.com</span></a>
+            <!-- Cloudflare's Email Obfuscation rewrites mailto links to /cdn-cgi/l/email-protection,
+                 which returns 404 to crawlers (Ahrefs flagged it as a broken page, Dec 2026).
+                 The email_off markers tell Cloudflare to leave this link alone. -->
+            <!--email_off--><a href="mailto:sales@nomadtwintowers.com"><span class="lbl">Email</span><span class="val">sales@nomadtwintowers.com</span></a><!--/email_off-->
             <a href="#location"><span class="lbl">Sales Gallery</span><span class="val">Eastleigh, Nairobi</span></a>
           </div>
         </div>
